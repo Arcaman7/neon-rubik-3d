@@ -1,5 +1,7 @@
 # Неоновый кубик Рубика
 
+**[Открыть кубик в ChatGPT Sites](https://neon-rubik-3d.arcaman7.chatgpt.site)** · Веб-версия доступна владельцу сайта.
+
 Браузерный 3D-кубик с металлическими гранями и неоновыми кромками. Режимы **3×3**, **5×5** и **10×10**. Каждая партия сохраняет своё состояние, пока страница открыта.
 
 ## Запуск
@@ -24,5 +26,3 @@ python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```sh
 node tests/model.mjs && node tests/sizes.mjs && node tests/interactions.mjs
 ```
-
-Отдельная [версия в ChatGPT Sites](https://neon-rubik-3d.arcaman7.chatgpt.site) сохраняет свой доступ и обновляется независимо от этого репозитория.
